@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="eyetracking_scorm" version="1.0"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>CAM 1.3</schemaversion>
+  </metadata>
+
+  <organizations default="eyetracking_org">
+    <organization identifier="eyetracking_org">
+      <title>Трекинг взгляда рентгенолога</title>
+      <item identifier="eyetracking_sco" identifierref="eyetracking_sco_ref">
+        <title>Слайды и тест по eye-tracking</title>
+      </item>
+    </organization>
+  </organizations>
+
+  <resources>
+  <resource identifier="eyetracking_sco_ref" type="webcontent" href="index.html" adlcp:scormtype="sco">
+    <file href="index.html"/>
+    <file href="styles.css"/>
+    <file href="app.js"/>
+    <file href="eyetrack.js"/>  
+  </resource>
+</resources>
+
+</manifest>

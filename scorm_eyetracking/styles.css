@@ -1,0 +1,388 @@
+:root {
+  --bg-main: #f3f4f6;
+  --card-bg: #ffffff;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --border: #e5e7eb;
+  --primary: #2563eb;
+  --primary-soft: #eff6ff;
+  --success: #16a34a;
+  --warning: #f97316;
+  --error: #dc2626;
+  --radius-lg: 12px;
+  --radius-md: 999px;
+}
+
+/* СБРОС / БАЗА */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+/* ОБОЛОЧКА КУРСА */
+
+.shell {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ШАПКА */
+
+header {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+h1 {
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.scoreboard {
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.scoreboard div {
+  white-space: nowrap;
+}
+
+.badge {
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: var(--radius-md);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+/* НАВИГАЦИЯ ПО СЛАЙДАМ */
+
+.slide-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.nav-btn {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: #f9fafb;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  color: var(--text-main);
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.nav-btn:hover {
+  background: #e5e7eb;
+}
+
+.nav-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.nav-btn.done {
+  border-color: var(--success);
+  color: var(--success);
+}
+
+/* СЦЕНА / СЛАЙДЫ */
+
+.stage {
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 24px 24px 20px;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.slide {
+  display: none;
+}
+
+.slide.active {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ВЕРХ СЛАЙДА */
+
+.slide-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+h2 {
+  font-size: 20px;
+}
+
+/* ТЕКСТ СЛАЙДА */
+
+p {
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+
+.card {
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  padding: 12px 14px;
+  background: #f9fafb;
+  margin: 8px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* КНОПКИ */
+
+button {
+  font-family: inherit;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  border-radius: var(--radius-md);
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.btn-ghost {
+  background: #f3f4f6;
+  border-color: var(--border);
+  color: var(--text-main);
+}
+
+.btn-ghost:hover {
+  background: #e5e7eb;
+}
+
+.btn-warm {
+  background: var(--warning);
+  border-color: var(--warning);
+  color: #ffffff;
+}
+
+.btn-warm:hover {
+  background: #ea580c;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* НИЖНЯЯ ПАНЕЛЬ УПРАВЛЕНИЯ */
+
+.controls {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.progress {
+  flex: 1;
+  min-width: 200px;
+  max-width: 360px;
+}
+
+.bar {
+  height: 6px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  width: 0;
+  background: var(--primary);
+  transition: width 0.3s ease;
+}
+
+#progress-text {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ТЕСТ */
+
+.quiz {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.quiz-question {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  padding: 12px 14px;
+  background: #f9fafb;
+}
+
+.quiz-question p {
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.quiz-question label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  margin: 4px 0;
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.quiz-question label:hover {
+  background: var(--primary-soft);
+  border-color: #bfdbfe;
+}
+
+.quiz-question.correct {
+  border-color: var(--success);
+  background: #ecfdf3;
+}
+
+.quiz-question.correct label {
+  border-color: var(--success);
+  background: #dcfce7;
+}
+
+.quiz-question.wrong {
+  border-color: var(--error);
+  background: #fef2f2;
+}
+
+.quiz-question.wrong label {
+  border-color: #fecaca;
+}
+
+.quiz-result {
+  margin-top: 10px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.note {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ПРОЧЕЕ */
+
+.placeholder {
+  color: var(--warning);
+  font-weight: 600;
+}
+
+/* АДАПТИВ */
+
+@media (max-width: 768px) {
+  .shell {
+    padding: 16px 10px 24px;
+  }
+
+  header {
+    padding: 12px 14px;
+  }
+
+  .stage {
+    padding: 18px 14px 16px;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .progress {
+    max-width: 100%;
+    margin: 4px 0;
+  }
+}

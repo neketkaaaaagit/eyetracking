@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eye-tracking рентгенолога: методы и технологии</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="eyetrack.js"></script>      
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div>
+        <div class="eyebrow">SCORM пакет</div>
+        <h1>Eye-tracking технологии для мониторинга работы рентгенолога</h1>
+        <div class="badge" id="learner-badge">Слушатель: <span id="learner-name">локальный просмотр</span></div>
+      </div>
+      <div class="meta">
+        <div class="scoreboard">
+          <div><strong>Слайды:</strong> <span id="score-slides">0</span>/<span id="score-slides-total">63</span></div>
+          <div><strong>Тест:</strong> <span id="score-test">0</span>/<span id="score-test-total">37</span></div>
+          <div><strong>Итого:</strong> <span id="score-total">0</span>/100</div>
+          <div><strong>Статус:</strong> <span id="score-status">нужно 85+</span></div>
+        </div>
+        <div class="note">Слайды дают 1, 2, 4, 8, 16, 32 балла. Тест дает 37 баллов.</div>
+      </div>
+    </header>
+
+    <nav class="slide-nav" id="slide-nav"></nav>
+
+    <main class="stage">
+      <!-- СЛАЙД 1: Информация об авторе -->
+      <section class="slide active" data-slide="1" data-type="info" data-points="1">
+        <div class="slide-head">
+          <span>Слайд 1 из 7</span>
+          <span>1 балл</span>
+        </div>
+        <h2>Автор и контекст работы</h2>
+        <div class="card">
+          <p><strong>Автор:</strong> Художников Никита Сергеевич</p>
+          <p><strong>Группа:</strong> Р-4208</p>
+          <p><strong>Направление:</strong> Веб-технологии</p>
+          <p><strong>Научный руководитель:</strong> Государев Илья Борисович</p>
+          <p><strong>Год:</strong> 2025-2026</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (1 балл)</button>
+        </div>
+      </section>
+
+      <!-- СЛАЙД 2: Проблема и мотивация -->
+      <section class="slide" data-slide="2" data-type="info" data-points="2">
+        <div class="slide-head">
+          <span>Слайд 2 из 7</span>
+          <span>2 балла</span>
+        </div>
+        <h2>Проблема и мотивация</h2>
+        <p>Рентгенологи пропускают до 30% патологий из-за усталости и невнимательности.</p>
+        <div class="grid stagger">
+          <div class="card" style="--delay: 0.05s">
+            <span class="tag">Статистика ошибок</span>
+            <p>30% ложноотрицательных диагнозов при КТ/МРТ.</p>
+          </div>
+          <div class="card" style="--delay: 0.1s">
+            <span class="tag">Нужен мониторинг</span>
+            <p>Eye-tracking фиксирует паттерны внимания в реальном времени.</p>
+          </div>
+          <div class="card" style="--delay: 0.15s">
+            <span class="tag">Цель исследования</span>
+            <p>Разработка системы анализа работы рентгенолога.</p>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (2 балла)</button>
+        </div>
+      </section>
+
+      <!-- СЛАЙД 3: Методы eye-tracking -->
+      <section class="slide" data-slide="3" data-type="info" data-points="4">
+        <div class="slide-head">
+          <span>Слайд 3 из 7</span>
+          <span>4 балла</span>
+        </div>
+        <h2>Методы eye-tracking</h2>
+        <p>Выделены ключевые технологии для медицинской визуализации.</p>
+        <div class="grid stagger">
+          <div class="card" style="--delay: 0.05s">
+            <span class="tag">Мониторные</span>
+            <p>Tobii Pro, EyeLink — точность 0.5°, частота 300 Гц.</p>
+          </div>
+          <div class="card" style="--delay: 0.1s">
+            <span class="tag">Очки</span>
+            <p>Pupil Labs, SMI — мобильность, калибровка на месте.</p>
+          </div>
+          <div class="card" style="--delay: 0.15s">
+            <span class="tag">Веб-камера</span>
+            <p>WebGazer, GazeRecorder — бюджетно, точность 2-3°.</p>
+          </div>
+          <div class="card" style="--delay: 0.2s">
+            <span class="tag">Гибридные</span>
+            <p>Комбинация ИИ + оптика для PACS-систем.</p>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (4 балла)</button>
+        </div>
+      </section>
+
+      <!-- СЛАЙД 4: Метрики анализа взгляда -->
+      <section class="slide" data-slide="4" data-type="info" data-points="8">
+        <div class="slide-head">
+          <span>Слайд 4 из 7</span>
+          <span>8 баллов</span>
+        </div>
+        <h2>Метрики анализа взгляда</h2>
+        <p>Ключевые показатели эффективности работы рентгенолога.</p>
+        <div class="grid stagger">
+          <div class="card" style="--delay: 0.05s">
+            <span class="tag">Время реакции</span>
+            <p>Time-to-first-fixation на патологию.</p>
+          </div>
+          <div class="card" style="--delay: 0.1s">
+            <span class="tag">Покрытие</span>
+            <p>AOI coverage — охват зон интереса.</p>
+          </div>
+          <div class="card" style="--delay: 0.15s">
+            <span class="tag">Саккады</span>
+            <p>Количество возвратов к зонам.</p>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (8 баллов)</button>
+        </div>
+      </section>
+
+      <!-- СЛАЙД 5: Интегральный индекс качества -->
+      <section class="slide" data-slide="5" data-type="info" data-points="16">
+        <div class="slide-head">
+          <span>Слайд 5 из 7</span>
+          <span>16 баллов</span>
+        </div>
+        <h2>Интегральный индекс качества</h2>
+        <p>Разрабатывается комплексная метрика Eye-Quality Score (EQS).</p>
+        <div class="card stagger">
+          <p style="--delay: 0.05s"><strong>Нормализация:</strong> Все метрики в диапазон [0,1].</p>
+          <p style="--delay: 0.1s"><strong>Взвешивание:</strong> AHP-метод (аналитическая иерархия).</p>
+          <p style="--delay: 0.15s"><strong>Пороги:</strong> EQS ≥ 0.8 — норма, 0.6-0.8 — контроль, &lt; 0.6 — обучение.</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (16 баллов)</button>
+        </div>
+      </section>
+
+      <!-- СЛАЙД 6: Практическая реализация -->
+      <section class="slide" data-slide="6" data-type="info" data-points="32">
+        <div class="slide-head">
+          <span>Слайд 6 из 7</span>
+          <span>32 балла</span>
+        </div>
+        <h2>Практическая реализация</h2>
+        <p>Архитектура измерительной системы для PACS.</p>
+        <div class="grid stagger">
+          <div class="card" style="--delay: 0.05s">
+            <span class="tag">Frontend</span>
+            <p>Расширение Chrome + WebGazer для PACS.</p>
+          </div>
+          <div class="card" style="--delay: 0.1s">
+            <span class="tag">Backend</span>
+            <p>Node.js + PostgreSQL для хранения сессий.</p>
+          </div>
+          <div class="card" style="--delay: 0.15s">
+            <span class="tag">Аналитика</span>
+            <p>Расчет EQS + дашборд для руководителя.</p>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (32 балла)</button>
+        </div>
+      </section>
+
+      <!-- СЛАЙД 7: ТЕСТ -->
+      <section class="slide" data-slide="7" data-type="test" data-points="37">
+        <div class="slide-head">
+          <span>Слайд 7 из 7</span>
+          <span>Тест 37 баллов</span>
+        </div>
+        <h2>Тест по теме (37 баллов)</h2>
+        <p>Ответьте на вопросы. Итоговый балл по тесту суммируется с баллами за слайды. Успех - 85 и выше.</p>
+        <form class="quiz" id="quiz-form">
+          <!-- Вопрос 1: Множественный выбор -->
+          <div class="quiz-question" data-question data-name="q1" data-type="multi" data-points="13" data-correct="latency;jitter;cpu;mos">
+            <p><strong>1.</strong> Какие метрики входят в Eye-Quality Score? (выберите все)</p>
+            <label><input type="checkbox" name="q1" value="latency" /> Задержка реакции на патологию</label>
+            <label><input type="checkbox" name="q1" value="jitter" /> Вариативность фиксаций</label>
+            <label><input type="checkbox" name="q1" value="cpu" /> Загрузка внимания</label>
+            <label><input type="checkbox" name="q1" value="mos" /> MOS оценка качества</label>
+            <label><input type="checkbox" name="q1" value="wrong1" /> Цветовая температура монитора</label>
+          </div>
+
+          <!-- Вопрос 2: Одиночный выбор -->
+          <div class="quiz-question" data-question data-name="q2" data-points="12" data-correct="normalization">
+            <p><strong>2.</strong> Как формируется EQS?</p>
+            <label><input type="radio" name="q2" value="normalization" /> Нормализация + взвешивание метрик</label>
+            <label><input type="radio" name="q2" value="wrong1" /> Сумма времени фиксаций</label>
+            <label><input type="radio" name="q2" value="wrong2" /> Средняя скорость саккад</label>
+          </div>
+
+          <!-- Вопрос 3: Одиночный выбор -->
+          <div class="quiz-question" data-question data-name="q3" data-points="12" data-correct="chrome">
+            <p><strong>3.</strong> Какая платформа для практической реализации?</p>
+            <label><input type="radio" name="q3" value="chrome" /> Chrome Extension + WebGazer</label>
+            <label><input type="radio" name="q3" value="wrong1" /> Новый видеокодек</label>
+            <label><input type="radio" name="q3" value="wrong2" /> Оффлайн-анализатор</label>
+          </div>
+        </form>
+        <div class="actions">
+          <button class="btn btn-warm" type="button" id="check-quiz">Проверить тест</button>
+          <span class="quiz-result" id="quiz-result">Тест еще не проверен.</span>
+        </div>
+        <div class="note">После проверки теста нажмите "Завершить попытку".</div>
+      </section>
+    </main>
+
+    <footer class="controls">
+      <button class="btn btn-ghost" type="button" id="prev-slide">Назад</button>
+      <div class="progress">
+        <div class="bar"><div class="bar-fill" id="progress-fill"></div></div>
+        <div id="progress-text">Слайд 1 из 7</div>
+      </div>
+      <button class="btn btn-ghost" type="button" id="next-slide">Вперед</button>
+      <button class="btn btn-primary" type="button" id="finish-attempt">Завершить попытку</button>
+    </footer>
+  </div>
+</body>
+</html>
